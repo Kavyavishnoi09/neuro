@@ -1,0 +1,25 @@
+# Node.js dependencies
+node_modules
+npm-debug.log*
+yarn-error.log*
+.pnpm
+.yarn
+.pnp.*
+
+# Build output
+.next
+dist
+out
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
